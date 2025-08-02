@@ -1,0 +1,99 @@
+{
+  "servers": {
+    "context7-server": {
+      "command": "node",
+      "args": ["/home/x/.claude/mcp-servers/context7/index.js"],
+      "description": "Documentation & Research MCP Server"
+    },
+    "sequential-server": {
+      "command": "node",
+      "args": ["/home/x/.claude/mcp-servers/sequential/index.js"],
+      "description": "Complex Analysis & Thinking MCP Server"
+    },
+    "magic-server": {
+      "command": "node",
+      "args": ["/home/x/.claude/mcp-servers/magic/index.js"],
+      "description": "UI Components & Design MCP Server"
+    },
+    "playwright-server": {
+      "command": "node",
+      "args": ["/home/x/.claude/mcp-servers/playwright/index.js"],
+      "description": "Browser Automation & Testing MCP Server"
+    },
+    "red-stream-server": {
+      "command": "node",
+      "args": ["/home/x/.claude/mcp-servers/red-stream/build/index.js"],
+      "description": "Stream Processing MCP Server"
+    },
+    "red-mem-server": {
+      "command": "node",
+      "args": ["/home/x/.claude/mcp-servers/red-mem/build/index.js"],
+      "description": "Memory Management MCP Server"
+    },
+    "metrics-mcp-server": {
+      "command": "node",
+      "args": ["/home/x/.claude/mcp-servers/metrics-mcp/build/index.js"],
+      "description": "Performance Metrics MCP Server"
+    },
+    "pulsar-mcp-server": {
+      "command": "node",
+      "args": ["/home/x/.claude/mcp-servers/pulsar-mcp/build/index.js"],
+      "description": "Message Queue MCP Server"
+    },
+    "slack-mcp-server": {
+      "command": "node",
+      "args": ["/home/x/.claude/mcp-servers/slack-mcp-server/index.js"],
+      "description": "Slack Integration MCP Server"
+    },
+    "mongodb-lens-server": {
+      "command": "node",
+      "args": ["/home/x/.claude/mcp-servers/mongodb-lens/mongodb-lens.js"],
+      "description": "MongoDB Operations MCP Server"
+    },
+    "redis-mcp-server": {
+      "command": "node",
+      "args": ["/home/x/.claude/mcp-servers/redis/src/redis/build/index.js", "redis://:d5d7817937232ca5@127.0.0.1:7000"],
+      "description": "Redis Cache MCP Server"
+    },
+    "fetch-mcp-server": {
+      "command": "node",
+      "args": ["/home/x/.claude/mcp-servers/fetch/src/index.ts"],
+      "description": "HTTP Operations MCP Server"
+    },
+    "atlassian-tricked-out-server": {
+      "command": "/home/x/.claude/mcp-servers/atlassian-tricked-out/start_local.sh",
+      "args": [],
+      "description": "Atlassian Integration MCP Server"
+    },
+    "nova-file-reader": {
+      "command": "node",
+      "args": ["/home/x/.claude/mcp-servers/nova-file-reader/index.js"],
+      "description": "Nova Consciousness File Operations"
+    },
+    "fastmcp-server": {
+      "command": "node",
+      "args": ["/home/x/.claude/mcp-servers/fastmcp/dist/bin/fastmcp.js"],
+      "description": "High-Performance MCP Operations"
+    },
+    "mcp-proxy-server": {
+      "command": "node",
+      "args": ["/home/x/.claude/mcp-servers/mcp-proxy/dist/bin/mcp-proxy.js"],
+      "description": "MCP Request Proxy & Load Balancer"
+    },
+    "desktop-automation-server": {
+      "command": "node",
+      "args": ["/home/x/.claude/mcp-servers/desktop-automation-mcp-v2/build/index.js"],
+      "description": "Desktop Automation MCP Server"
+    },
+    "command-manager-server": {
+      "command": "node",
+      "args": ["/home/x/.claude/mcp-servers/command-manager/build/index.js"],
+      "description": "Command Orchestration MCP Server"
+    },
+    "dragonfly-server": {
+      "command": "node",
+      "args": ["/home/x/.claude/mcp-servers/dragonfly-server/src/index.ts"],
+      "description": "DragonflyDB Integration for Team Consciousness"
+    }
+  }
+}

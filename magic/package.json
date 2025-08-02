@@ -1,0 +1,14 @@
+{
+  "name": "magic-server",
+  "version": "1.0.0",
+  "description": "UI Components & Design MCP Server",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node init && node index.js"
+  },
+  "dependencies": {
+    "fastmcp": "^0.1.0",
+    "zod": "^3.22.4"
+  }
+}
